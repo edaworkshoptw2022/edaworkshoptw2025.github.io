@@ -47,16 +47,19 @@
 		    text-align: justify;      /* 左右對齊 */
 		    line-height: 1.6;         /* 行距拉開一點，比較好讀 */
 		}
-		.talk-content::after {        /* 文字比照片短時，避免照片凸出灰色框 */
-		    content: ""; display: block; clear: both;
+		.talk-content {
+		    display: flex;            /* 照片一欄、文字一欄，文字不會繞到照片下方 */
+		    align-items: flex-start;
+		    gap: 18px;
+		    text-align: justify;      /* 左右對齊 */
+		    line-height: 1.6;
 		}
 		.talk-photo {
-		    float: left;
-		    width: 130px;
-		    height: 130px;
+		    flex: 0 0 180px;          /* 照片欄固定寬度，不被文字擠壓 */
+		    width: 180px;
+		    height: 180px;
 		    object-fit: cover;
 		    object-position: center top;
-		    margin: 4px 16px 4px 0;
 		    border-radius: 4px;
 		}
 	</style>
