@@ -43,6 +43,22 @@
 		a:hover {
 			color: #ff7575;
 		}
+		.talk-content {
+		    text-align: justify;      /* 左右對齊 */
+		    line-height: 1.6;         /* 行距拉開一點，比較好讀 */
+		}
+		.talk-content::after {        /* 文字比照片短時，避免照片凸出灰色框 */
+		    content: ""; display: block; clear: both;
+		}
+		.talk-photo {
+		    float: left;
+		    width: 130px;
+		    height: 130px;
+		    object-fit: cover;
+		    object-position: center top;
+		    margin: 4px 16px 4px 0;
+		    border-radius: 4px;
+		}
 	</style>
 </head>
 
@@ -300,6 +316,7 @@
 			<td bgcolor="#e1e1e1">
 				<div class="talk-content">
 					<!--【請填入講師介紹】 -->
+					<img class="talk-photo" src="pic/EDA Workshop 2026_Wilbert Chen.png" alt="Wilbert Chen">
 					Wilbert Chen is a Senior Technical Marketing Manager at Cadence Design Systems with more than 20 years of experience in IC design and advanced packaging. He previously served as Deputy R&D Director at the Electronic and Optoelectronic System Research Laboratories of Taiwan’s Industrial Technology Research Institute (ITRI). His expertise spans chip, package, and board co-design, digital IC design from specification to physical implementation, and advanced packaging for 2.5D and 3D integration. He also has experience designing high-speed data converters and SerDes IP. He has published in the IEEE Journal of Solid-State Circuits and at ISSCC, A-SSCC, and CICC, and is a named inventor on dozens of granted U.S. patents in IC design.
 				</div>
 			</td>
@@ -331,6 +348,7 @@
 			<td bgcolor="#e1e1e1">
 				<div class="talk-content">
 					<!--【請填入講師介紹】-->
+					<img class="talk-photo" src="pic/EDA Workshop 2026_James Yang.jpg" alt="楊健盟 博士">
 					楊健盟(James Yang)博士畢業於清華大學、美國南加大，並於2006年獲全額獎學金赴紐約大學攻讀電機博士，研究晶片安全與高效能運算。創立擷發科技前，楊健盟即開發全球首顆多介面網路安全晶片，並將核心IP成功授權美國CPU設計公司，開創台灣IC業對美授權先例。創業後，他帶領團隊推出IP市集、委外設計平台與雲端協作工具，接續開發晶片架構設計工具Architecture Compiler及效能分析平台Performance Analyzer，廣獲高通、聯詠、創意等客戶肯定。近年擷發科技積極進入車載及無人機市場，推動「雙引擎策略」——CAPS（AI 跨平台部署解決方案）與CATS（客製化ASIC設計服務），並推出無程式碼AI視覺平台AIVO，降低AI應用門檻。提出「Designless」設計模式，打造可用成熟製程實現先進效能的新路徑，並完美結合Edge AI落地所需要的軟硬體整合，引領台灣邁向AI半導體設計新世代。
 				</div>
 			</td>
@@ -361,6 +379,7 @@
 			<td bgcolor="#e1e1e1">
 				<div class="talk-content">
 					<!--【請填入講師介紹】-->
+					<img class="talk-photo" src="pic/EDA Workshop 2026_Jimmy Liu.jpg" alt="劉建男 博士">
 					Dr. Chien-Nan (Jimmy) Liu is Director General of the Taiwan Semiconductor Research Institute (TSRI) and a professor in the Department of Electronics and Electrical Engineering at National Yang Ming Chiao Tung University (NYCU). His research focuses on electronic design automation, particularly modeling and synthesis of analog and mixed-signal circuits, power and noise modeling, and functional verification of system-on-chip designs. He has also led research on AI-assisted design and verification for heterogeneous systems. Dr. Liu received the 2011 Distinguished Young Scholar Award from the Taiwan IC Design Society and has earned multiple awards for teaching and student mentoring at National Central University and NYCU. He previously chaired both his department at NYCU and the Taiwan Chapter of ACM SIGDA.
 				</div>
 			</td>
@@ -390,6 +409,7 @@
 		<tr>
 			<td bgcolor="#e1e1e1">
 				<div class="talk-content">
+					<img class="talk-photo" src="pic/EDA Workshop 2026_Donnie Chen.jpg" alt="陳東傑 博士">
 					Donnie (Tung-Chieh) Chen is a Senior Director of R&D Engineering at Synopsys, working on digital implementation. He has joined Synopsys twice through acquisition: first as an R&D manager at SpringSoft, which Synopsys acquired in 2012, and again in 2023, when Synopsys acquired Maxeda Technology, the company he co-founded in 2015 and led as CEO. He received his Ph.D. from the Graduate Institute of Electronics Engineering, National Taiwan University, in 2008, and was a visiting scholar at the University of Texas at Austin in 2007. He received the DAC Under-40 Innovators Award in 2021 and the Outstanding ICT Elite Award (傑出資訊人才獎) in 2023. He is the General Chair of ISPD 2027, to be held in Taipei.
 				</div>
 			</td>
